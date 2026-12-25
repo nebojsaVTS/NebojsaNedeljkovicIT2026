@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="sr-Latn">
+  <head>
+    <meta charset="utf-8" />
+    <title>G Garage</title>
+    <meta name="author" content="Nebojša Nedeljković" />
+    <link rel="icon" href="znak.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="stil.css" />
+    <script src="izbor.js" defer></script>
+  </head>
+  <body>
+    <header id="vrh">
+      <nav class="sirina" aria-label="Glavni meni">
+        <a class="logo" href="#vrh"
+          ><img src="znak.svg" alt="" width="42" height="42" />G GARAGE</a
+        >
+        <a class="meni" href="#usluge">Usluge</a>
+        <a class="meni" href="#pitanja">Česta pitanja</a>
+        <a class="okvir" href="#cena">Cenovnik <span>↗</span></a>
+      </nav>
+    </header>
+    <main>
+      <section class="naslovna">
+        <img class="auto" src="garaza.png" fetchpriority="high" />
+        <div class="sirina">
+          <div class="etiketa">G Garage studio</div>
+          <h1>Auto detailing</h1>
+          <p>
+            Od dubinskog pranja sedišta do poliranja laka. Izaberi šta je
+            potrebno tvom automobilu.
+          </p>
+          <a class="dugme" href="#usluge">Pogledaj usluge <b>↓</b></a>
+        </div>
+      </section>
+      <section id="usluge" class="sirina blok">
+        <div class="etiketa">Usluge i cene</div>
+        <h2>Usluge</h2>
+        <div class="kartice">
+          <article>
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="M13 6h6l2 8-7 2zM14 20l7-2 5 12h12q5 0 5 7H20zM8 19l7 22h26"
+              />
+            </svg>
+            <h3>Dubinsko pranje</h3>
+            <p>
+              Usisavanje, dubinsko pranje enterijera i čišćenje plastike,
+              patosnica i prtljažnika.
+            </p>
+            <button type="button" data-cena="7000" aria-pressed="false">
+              7.000 RSD <span>+</span>
+            </button>
+          </article>
+          <article>
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="M22 5q1 16 16 17-15 1-16 17-1-16-16-17Q21 21 22 5ZM38 3v10m-5-5h10M9 33v10m-5-5h10"
+              />
+            </svg>
+            <h3>Poliranje automobila</h3>
+            <p>
+              Jednoslojno poliranje laka za ublažavanje sitnih ogrebotina i
+              vraćanje sjaja karoseriji.
+            </p>
+            <button type="button" data-cena="10000" aria-pressed="false">
+              10.000 RSD <span>+</span>
+            </button>
+          </article>
+          <article>
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="M25 10q19 1 19 14T25 38q-8-14 0-28ZM4 15h12M4 24h11M4 33h12"
+              />
+            </svg>
+            <h3>Obnova farova</h3>
+            <p>
+              Brušenje i poliranje oba plastična fara, uz završni sloj zaštite
+              od UV zračenja.
+            </p>
+            <button type="button" data-cena="3000" aria-pressed="false">
+              3.000 RSD <span>+</span>
+            </button>
+          </article>
+        </div>
+        <div id="cena">
+          <div>
+            <strong>Okvirna cena</strong>
+            <p>
+              Dodaj usluge znakom +. Konačna cena zavisi od stanja i veličine
+              vozila.
+            </p>
+          </div>
+          <output aria-live="polite">0 RSD</output>
+        </div>
+      </section>
+      <section id="pitanja" class="sirina blok">
+        <div class="etiketa">Česta pitanja</div>
+        <h2>Pre dolaska u studio</h2>
+        <details>
+          <summary>Kako da pripremim auto za pranje?</summary>
+          <p>
+            Izvadi lične stvari iz vrata, kaseta i prtljažnika. Pokaži nam fleke
+            na koje posebno treba da obratimo pažnju.
+          </p>
+        </details>
+        <details>
+          <summary>Da li poliranje uklanja svaku ogrebotinu?</summary>
+          <p>
+            Poliranjem ublažavamo površinske tragove. Duboke ogrebotine koje
+            prolaze kroz lak mogu zahtevati farbanje.
+          </p>
+        </details>
+        <details>
+          <summary>Mogu li da kombinujem usluge?</summary>
+          <p>
+            Da. U odeljku <a href="#usluge">Usluge</a> izaberi više stavki.
+            Ponovnim klikom na cenu uklanjaš uslugu iz obračuna.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <div class="sirina">
+        <small>© 2026 Nebojša Nedeljković</small
+        ><a
+          href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fkorisnik.github.io%2FImePrezimeVD2026%2F"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Podeli na Facebooku ↗</a
+        ><a href="#vrh">Na vrh ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
