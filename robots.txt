@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nebojsavts.github.io/NebojsaNedeljkovicIT2026/sitemap.xml
